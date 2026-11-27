@@ -56,6 +56,7 @@ Every command is a function of the simulation time `t`:
 │   ├── Simulation result.mp4          Screen recording of the Mechanics Explorer replay
 ├── docs/
 │   └── Mobile_Manipulator_Final_Report.pdf
+│   └── Mobile_Manipulator_Presentation.pptx
 └── LICENSE
 ```
 
