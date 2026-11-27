@@ -1,6 +1,6 @@
 # Design and Simulation of a Pick-and-Place Mobile Manipulator
 
-Robotics II (MAR3106) capstone project, Faculty of Engineering, Department of Mechatronics and Robotics Engineering,
+Robotics II (MAR3106), Faculty of Engineering, Department of Mechatronics and Robotics Engineering,
 International University of East Africa (IUEA).
 
 - **Group 1:** Muzusangabo Toto (24/511/BSMRE-J), Ashuza Cirhuza (24/637/BSMRE-J)
@@ -85,7 +85,7 @@ SolidWorks is **not** needed to run the simulation. The CAD model is already imp
    ```
 4. Open the model:
    ```matlab
-   open_system('[model_name].slx')
+   open_system('robotics2_project.slx')
    ```
 5. Check the solver settings (Modeling > Model Settings): variable-step solver `ode15s`, relative tolerance `1e-3`,
    stop time `21` s.
@@ -115,17 +115,17 @@ If the Mechanics Explorer window does not open, make sure the model has the Mech
 
 ## 6. Forward-kinematics check
 
-`kinematics/fk_check.py` multiplies the three Denavit-Hartenberg matrices for three joint configurations and prints the
+`Forwar_mobile_manipulator.py` multiplies the three Denavit-Hartenberg matrices for three joint configurations and prints the
 tip position. It is compared with the hand calculation in Section 7 of the report.
 
 ```
-python kinematics/fk_check.py
+python kinematics/Forwar_mobile_manipulator.py
 ```
 
 ## 7. Results
 
 The results of the trials, the plots and the comparison with the requirements are in Section 9 of the report
-(`docs/Group1_[ShortTitle]_FinalReport.pdf`).
+(`Mobile_Manipulator_Final_Report.pdf`).
 
 ## 8. Known limitations
 
@@ -134,12 +134,6 @@ The results of the trials, the plots and the comparison with the requirements ar
 - Joints are ideal motion sources: no torque, speed or backlash limits are modelled.
 - Results are from simulation only; there is no hardware validation.
 
-## 9. AI-tool declaration
-
-An AI assistant (Claude, by Anthropic) was used to help draft the report text, structure the report, produce figures and
-check calculations. The authors reviewed the content and are responsible for every statement and number. See Appendix E
-of the report.
-
 ## 10. Authors and contact
 
-Group 1, Robotics II (MAR3106), IUEA. [Add your emails if you wish.]
+Group 1, Robotics II (MAR3106), IUEA. [https://www.linkedin.com/in/muzusangabototo/, https://www.linkedin.com/in/ashuza-cirhuza-martin-a6338139a/]
