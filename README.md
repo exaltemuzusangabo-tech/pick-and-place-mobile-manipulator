@@ -77,7 +77,7 @@ SolidWorks is **not** needed to run the simulation. The CAD model is already imp
 1. Install MATLAB with Simulink, Simscape and Simscape Multibody.
 2. Clone or download this repository:
    ```
-   git clone [[repository link]](https://github.com/exaltemuzusangabo-tech/pick-and-place-mobile-manipulator/edit/main/README.md)
+   git clone [[[repository link]](https://github.com/exaltemuzusangabo-tech/pick-and-place-mobile-manipulator/edit/main/README.md)](https://github.com/exaltemuzusangabo-tech/pick-and-place-mobile-manipulator/blob/main/README.md)
    ```
 3. Start MATLAB and set the current folder to `simulink/`:
    ```matlab
