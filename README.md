@@ -5,7 +5,7 @@ International University of East Africa (IUEA).
 
 - **Group 1:** Muzusangabo Toto (24/511/BSMRE-J), Ashuza Cirhuza (24/637/BSMRE-J)
 - **Supervisor:** Dr. Stanley Mugisha
-- **Submission date:** 27 November 2026
+- **Submission date:** 29 November 2026
 
 ## 1. What this project does
 
@@ -22,26 +22,40 @@ Every command is a function of the simulation time `t`:
 
 ## 2. Repository structure
 
-> Replace the names in brackets with your real file names before publishing.
 
 ```
 .
 ├── README.md
 ├── cad/
-│   ├── [assembly_name].SLDASM          SolidWorks assembly
-│   ├── [part files].SLDPRT             SolidWorks parts
-│   └── [exported_xml_and_step_files]   Simscape Multibody Link export
+│   ├── robotics2_project.SLDASM           Final robot's assembly
+│   ├── Gripper Assem 1.SLDASM.SLDASM      Prototype of gripper assembly
+│   ├── gripperaassemblyreal.SLDASM        Gripper assembly
+│   ├── [part files].SLDPRT                SolidWorks parts
+│   ├── Base.SLDPRT                        Chassis
+│   ├── base_arm.SLDPRT
+│   ├── BaseChassis.SLDPRT
+│   ├── Gear Arm 1.SLDPRT
+│   ├── Gear Arm 2.SLDPRT
+│   ├── Grip.SLDPRT
+│   ├── link1.SLDPRT
+│   ├── link2.SLDPRT
+│   ├── link.SLDPRT
+│   ├── linkgripper.SLDPRT
+│   ├── Microservo horn.SLDPRT
+│   ├── plates.SLDPRT
+│   ├── Servo Micro.SLDPRT
+│   ├── wheel.SLDPRT
 ├── simulink/
-│   ├── [model_name].slx                Simulink / Simscape Multibody model
+│   ├── robotics2_project.slx                Simulink / Simscape Multibody model
+│   ├── robotics2_project.slxc
 │   ├── driving.m                       Base controller (MATLAB Function block)
 │   └── arm_ik.m                        Arm controller (MATLAB Function block)
 ├── kinematics/
-│   └── fk_check.py                     Forward-kinematics check for 3 joint configurations
+│   └── Forwar_mobile_manipulator.py     Forward-kinematics check for 3 joint configurations
 ├── results/
-│   ├── [simulation_video].mp4          Screen recording of the Mechanics Explorer replay
-│   └── [trial_results].csv             Results of the 10 trials
+│   ├── Simulation result.mp4          Screen recording of the Mechanics Explorer replay
 ├── docs/
-│   └── Group1_[ShortTitle]_FinalReport.pdf
+│   └── Mobile_Manipulator_Final_Report.pdf
 └── LICENSE
 ```
 
@@ -49,7 +63,7 @@ Every command is a function of the simulation time `t`:
 
 | Item | Version |
 |:--|:--|
-| MATLAB | [R20xx], the version used for the simulation |
+| MATLAB | [R2023a], the version used for the simulation |
 | Simulink | same release as MATLAB |
 | Simscape | same release as MATLAB |
 | Simscape Multibody | same release as MATLAB |
@@ -63,7 +77,7 @@ SolidWorks is **not** needed to run the simulation. The CAD model is already imp
 1. Install MATLAB with Simulink, Simscape and Simscape Multibody.
 2. Clone or download this repository:
    ```
-   git clone [repository link]
+   git clone [[repository link]](https://github.com/exaltemuzusangabo-tech/pick-and-place-mobile-manipulator/edit/main/README.md)
    ```
 3. Start MATLAB and set the current folder to `simulink/`:
    ```matlab
