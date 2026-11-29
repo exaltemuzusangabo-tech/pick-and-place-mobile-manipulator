@@ -30,8 +30,7 @@ Every command is a function of the simulation time `t`:
 │   ├── robotics2_project.SLDASM           Final robot's assembly
 │   ├── Gripper Assem 1.SLDASM.SLDASM      Prototype of gripper assembly
 │   ├── gripperaassemblyreal.SLDASM        Gripper assembly
-│   ├── [part files].SLDPRT                SolidWorks parts
-│   ├── Base.SLDPRT                        Chassis
+│   ├── Base.SLDPR
 │   ├── base_arm.SLDPRT
 │   ├── BaseChassis.SLDPRT
 │   ├── Gear Arm 1.SLDPRT
