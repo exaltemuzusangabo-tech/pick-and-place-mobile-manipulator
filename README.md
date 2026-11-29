@@ -134,6 +134,12 @@ The results of the trials, the plots and the comparison with the requirements ar
 - Joints are ideal motion sources: no torque, speed or backlash limits are modelled.
 - Results are from simulation only; there is no hardware validation.
 
+## 9. AI-tool declaration
+
+Two AI assistants (Claude, from Anthropic; Gemini, from Google) were used during this
+project to help structure this report, generate the figures and plots from computed data. The AI
+did not run the Simulink simulation.
+
 ## 10. Authors and contact
 
 Group 1, Robotics II (MAR3106), IUEA. [https://www.linkedin.com/in/muzusangabototo/, https://www.linkedin.com/in/ashuza-cirhuza-martin-a6338139a/]
